@@ -1,0 +1,17 @@
+# Secretos
+.env
+*.pem
+*.ppk
+
+# Front
+cliente/node_modules/
+cliente/dist/
+
+# Back
+servicio/target/
+
+# IDEs y sistema
+.idea/
+*.iml
+.vscode/
+.DS_Store

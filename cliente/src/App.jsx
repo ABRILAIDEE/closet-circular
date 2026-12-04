@@ -86,7 +86,9 @@ export default function App() {
               <button className="boton suave" onClick={salir}>Salir</button>
             </>
           ) : (
-            <button className="boton" onClick={() => setAccediendo(true)}>Entrar</button>
+            <><button className="boton" onClick={() => setAccediendo(true)}>Entrar</button>
+             <button className="boton" onClick={() => setAccediendo(true)}>Entrar</button>
+             <button className="boton" onClick={() => setAccediendo(true)}>Entrar</button></>
           )}
         </div>
       </header>
